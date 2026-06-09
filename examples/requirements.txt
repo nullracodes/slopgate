@@ -1,0 +1,5 @@
+# Try: slopgate scan examples/
+requests==2.31.0
+django==5.0.1
+reqeusts==1.0.0
+slopgate-totally-hallucinated-pkg-9f3z==0.0.1
